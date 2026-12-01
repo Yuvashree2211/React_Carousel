@@ -267,4 +267,3 @@ body {
 
 ## RESULT
 The program for creating Image Carousel using React is executed successfully.
->>>>>>> e86a304102f435b9342eb4dfc5751fbdc61874e6
